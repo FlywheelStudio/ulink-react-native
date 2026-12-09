@@ -1,17 +1,17 @@
 # @ulinkly/react-native
 
-[React Native deep linking guide](https://ulink.ly/framework/react-native) | [Docs](https://docs.ulink.ly/getting-started/react-native) | [Migrating from Firebase Dynamic Links](https://ulink.ly/migrate/firebase-dynamic-links) | [Pricing](https://ulink.ly/pricing)
+[React Native deep linking guide](https://ulink.ly/framework/react-native?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native) | [Docs](https://docs.ulink.ly/getting-started/react-native?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native) | [Migrating from Firebase Dynamic Links](https://ulink.ly/migrate/firebase-dynamic-links?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native) | [Pricing](https://ulink.ly/pricing?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native)
 
-Official [Ulinkly](https://ulink.ly) deep linking SDK for React Native and Expo. Bridges the native iOS (`ULinkSDK 1.1.1`) and Android (`ly.ulink:ulink-sdk 1.1.0`) SDKs via the Expo Modules API, delivering full feature parity with the Flutter SDK: dynamic links, deferred deep linking, install attribution, reinstall detection, session tracking, and MAU dedup via persistent device ID.
+Official [Ulinkly](https://ulink.ly/?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native) deep linking SDK for React Native and Expo. Bridges the native iOS (`ULinkSDK 1.1.1`) and Android (`ly.ulink:ulink-sdk 1.1.0`) SDKs via the Expo Modules API, delivering full feature parity with the Flutter SDK: dynamic links, deferred deep linking, install attribution, reinstall detection, session tracking, and MAU dedup via persistent device ID.
 
 ## ULink SDKs
 
 ULink ships native SDKs for every major mobile platform:
 
-- **iOS** — [`ULinkSDK`](https://docs.ulink.ly/getting-started/ios) (CocoaPods + SPM)
-- **Android** — [`ly.ulink:ulink-sdk`](https://docs.ulink.ly/getting-started/android) (Maven Central)
-- **Flutter** — [`flutter_ulink_sdk`](https://docs.ulink.ly/getting-started/flutter) (pub.dev)
-- **React Native / Expo** — [`@ulinkly/react-native`](https://docs.ulink.ly/getting-started/react-native) (this package)
+- **iOS** — [`ULinkSDK`](https://docs.ulink.ly/getting-started/ios?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native) (CocoaPods + SPM)
+- **Android** — [`ly.ulink:ulink-sdk`](https://docs.ulink.ly/getting-started/android?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native) (Maven Central)
+- **Flutter** — [`flutter_ulink_sdk`](https://docs.ulink.ly/getting-started/flutter?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native) (pub.dev)
+- **React Native / Expo** — [`@ulinkly/react-native`](https://docs.ulink.ly/getting-started/react-native?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native) (this package)
 
 ## Requirements
 
@@ -27,7 +27,7 @@ Using Claude Code, Cursor, Codex, or another AI coding agent? Install the ULink 
 npx skills add https://ulink.ly
 ```
 
-Then ask your assistant to **"setup ulink"** — it'll detect your React Native project, configure your ULink dashboard, edit your native files, and verify the integration. Works with 50+ AI agents via the [open agent-skills CLI](https://github.com/vercel-labs/skills). [Learn more →](https://docs.ulink.ly/getting-started/ai-setup)
+Then ask your assistant to **"setup ulink"** — it'll detect your React Native project, configure your ULink dashboard, edit your native files, and verify the integration. Works with 50+ AI agents via the [open agent-skills CLI](https://github.com/vercel-labs/skills). [Learn more →](https://docs.ulink.ly/getting-started/ai-setup?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native)
 
 ---
 
@@ -103,7 +103,7 @@ Skip this section if you are using the config plugin.
 
 ### ULink Dashboard
 
-Before configuring native files, register your app in the [ULink dashboard](https://ulink.ly):
+Before configuring native files, register your app in the [ULink dashboard](https://ulink.ly/?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native):
 
 1. Create a project and note your **API key**.
 2. Under **Configure → iOS**: enter your Bundle ID, URL scheme, and Apple Team ID.
@@ -175,7 +175,7 @@ If for any reason you need to wire manually, forward both callbacks through `RCT
 
 Note: ULink automatically serves the `.well-known/assetlinks.json` file for your registered domain — no manual hosting required.
 
-To check your domain's files, use the free [AASA validator](https://ulink.ly/tools/apple-app-site-association-validator) (iOS) and [assetlinks.json validator](https://ulink.ly/tools/assetlinks-validator) (Android). To check a link end to end, use the [deep link tester](https://ulink.ly/tools/deep-link-tester).
+To check your domain's files, use the free [AASA validator](https://ulink.ly/tools/apple-app-site-association-validator?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native) (iOS) and [assetlinks.json validator](https://ulink.ly/tools/assetlinks-validator?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native) (Android). To check a link end to end, use the [deep link tester](https://ulink.ly/tools/deep-link-tester?utm_source=npm&utm_medium=readme&utm_campaign=sdk-react-native).
 
 ---
 
